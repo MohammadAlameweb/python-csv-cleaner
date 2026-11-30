@@ -16,10 +16,10 @@ A zero-dependency Python 3 CLI utility that cleans, standardizes, and audits mes
 Quick Start
 Requires Python 3.10+ (standard library only — no pip install needed).
 
+Bash
 python csv_cleaner.py input.csv output_cleaned.csv
-
 Example JSON Output
-
+JSON
 {
   "total_input_rows": 130,
   "clean_output_rows": 110,
