@@ -11,7 +11,7 @@ A zero-dependency Python 3 CLI utility that cleans, standardizes, and audits mes
 - Deduplicates records and prints a structured JSON audit summary
 
 ## Sample Audit Results (130-Row Test Dataset)
-[CSV%20RESULTS.png]
+[./CSV%20RESULTS.png]
 
 Quick Start
 Requires Python 3.10+ (standard library only — no pip install needed).
